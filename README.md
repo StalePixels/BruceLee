@@ -8,6 +8,16 @@ Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
 You need the original game as `BRUCELEE.TAP`. The program reads its rooms, figures, texts and sounds from that file, and has none of them itself. You must own the original or be allowed to use it.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Bruce Lee Enhancer](https://spun.nextbestnetwork.com/catalogue/ylmpvw). On a Next with SPUN:
+
+```
+.spun get ylmpvw
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/ylmpvw/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/bruce_lee](https://www.stalepixels.com/dev/spooge/bruce_lee/).
+
 ## Play
 
 Put `BruceLee.nex` in a folder on the SD card and start it from the NextZXOS Browser. If `BRUCELEE.TAP` is not in the same folder, the program downloads it once, over WiFi.
