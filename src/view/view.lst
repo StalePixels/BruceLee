@@ -1,0 +1,5 @@
+view.c
+cells.asm
+figures.c
+text.c
+load.c
